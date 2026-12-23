@@ -5,59 +5,1831 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8fafc">
 <meta name="description" content="A compact three-finger robotic hand and a kinematically matched wearable exoskeleton for direct, retargeting-free dexterous manipulation.">
+
 <title>Three-Fingered Co-Design Dexterous Hand Universal Manipulation Interface</title>
+
 <style>
-:root{--ink:#152238;--muted:#5b687c;--blue:#205cbd;--line:#dae2eb;--mist:#f3f6fa;--white:#fff;--width:1152px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}figure{margin:0}button{font:inherit}header{height:70px;position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{max-width:var(--width);height:100%;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:-.045em;font-size:19px;white-space:nowrap}.brand-mark{height:25px;width:25px;display:flex;align-items:end;justify-content:center;gap:3px}.brand-mark span{display:block;background:var(--blue);width:5px;border-radius:2px}.brand-mark span:nth-child(1){height:13px;transform:rotate(-25deg);margin-bottom:3px}.brand-mark span:nth-child(2){height:23px}.brand-mark span:nth-child(3){height:18px}.nav-links{display:flex;gap:28px;color:var(--muted);font-size:14px;font-weight:600}.nav-links a:hover,.nav-links a:focus-visible{color:var(--blue)}.wrap{max-width:var(--width);margin:auto;padding:0 24px}.hero{padding:60px 0 44px;text-align:center;background:linear-gradient(180deg,#fff 0%,#f7faff 100%);border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0}h1{max-width:1020px;margin:auto;font-size:clamp(35px,4.7vw,60px);font-weight:750;line-height:1.1;letter-spacing:-.052em;text-wrap:balance}h1 span{color:var(--blue)}.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.6;color:var(--muted);max-width:770px;margin:25px auto 0;text-wrap:pretty}.hero-visual{position:relative;max-width:870px;margin:16px auto 0;padding:0 16px 15px}.hero-visual img{width:100%;height:auto;position:relative;filter:drop-shadow(0 12px 14px #1a37531a)}.hero-labels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:-15px;position:relative;font-weight:650;font-size:14px;letter-spacing:-.015em;color:#334764}.hero-labels span{display:block}.hero-labels small{display:block;font-weight:400;font-size:13px;color:var(--muted)}.specbar{display:grid;grid-template-columns:repeat(3,1fr);margin:30px auto 0;max-width:970px;border-top:1px solid var(--line);padding-top:25px}.spec{padding:0 16px}.spec+.spec{border-left:1px solid var(--line)}.spec strong{font-size:clamp(26px,4vw,40px);letter-spacing:-.055em;line-height:1.1;display:block;color:var(--blue);font-weight:650}.spec span{display:block;font-size:14px;color:var(--muted);margin-top:7px}.section{padding:78px 0;border-bottom:1px solid var(--line)}.section-head{max-width:800px;margin-bottom:36px}.eyebrow{font-size:13px;letter-spacing:.105em;text-transform:uppercase;font-weight:700;color:var(--blue);margin-bottom:10px}.section h2{font-size:clamp(29px,3.5vw,42px);line-height:1.18;letter-spacing:-.04em;margin-bottom:14px;font-weight:730;text-wrap:balance}.section p{color:var(--muted);text-wrap:pretty}.overview-grid{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line);gap:28px;padding-top:25px}.overview-grid h3{font-size:20px;line-height:1.25;margin-bottom:9px;letter-spacing:-.025em}.overview-grid p{font-size:15px;line-height:1.7}.hardware{background:#f8fafc}.design-row{display:grid;grid-template-columns:1.18fr 1fr;gap:55px;align-items:center;margin:35px 0 62px}.design-row:last-child{margin-bottom:0}.design-row.reverse{grid-template-columns:1fr 1.18fr}.design-row.reverse .design-visual{order:2}.design-visual{background:#fff;border:1px solid var(--line);border-radius:12px;min-height:330px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;gap:10px;padding:16px}.design-visual figure{width:50%;align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center}.design-visual figure+figure{border-left:1px solid #edf1f5}.design-visual figure img{width:100%;height:270px;object-fit:contain}.design-visual figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:7px}.wearable-visual{background:linear-gradient(135deg,#fff,#eaf0f7);min-height:360px;align-items:stretch;padding:0;gap:0}.wearable-visual figure{width:43%;padding:15px 10px;align-self:center}.wearable-visual figure+figure{width:57%;padding:0;align-self:end;border:0;overflow:hidden}.wearable-visual figure img{height:290px}.wearable-visual figure+figure img{height:345px;width:100%;object-fit:contain;object-position:center bottom}.wearable-visual figure+figure figcaption{margin:0 0 12px}.design-copy h3{font-size:28px;line-height:1.2;letter-spacing:-.035em;margin-bottom:12px}.design-copy ul{margin:18px 0 0;padding:0;list-style:none}.design-copy li{border-top:1px solid var(--line);display:grid;grid-template-columns:8px 1fr;gap:13px;padding:10px 0;font-size:15px;color:#455268;align-items:baseline}.design-copy li::before{content:"";height:6px;width:6px;background:var(--blue);border-radius:50%;position:relative;top:-2px}.design-copy b{color:var(--ink);font-weight:650}.technical-detail{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:35px}.detail{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;padding:15px;background:#fff;border:1px solid var(--line);border-radius:10px}.detail img{height:105px;width:120px;object-fit:contain}.detail h3{font-size:16px;margin-bottom:4px}.detail p{font-size:14px;line-height:1.55}.teleoperation{background:#fff}.tele-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center}.photo{border-radius:10px;width:100%;overflow:hidden;background:#e4eaf1}.photo img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}.caption{font-size:14px;color:var(--muted);padding-top:10px}.signal-path{display:flex;flex-direction:column;gap:0}.step{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;padding:15px 0;border-bottom:1px solid var(--line)}.step:first-child{padding-top:0}.step:last-child{padding-bottom:0;border:0}.step span{font-size:15px;font-weight:700;color:var(--blue);border:1px solid #c9ddfa;border-radius:6px;background:#f0f6ff;display:grid;place-content:center;height:30px}.step h3{font-size:17px;margin-bottom:2px;line-height:1.4}.step p{font-size:15px}.demo-section{background:#f3f6fa}.demo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.demo{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.demo img{width:100%;aspect-ratio:16/9;object-fit:cover}.demo figcaption{padding:20px 22px 23px}.demo h3{font-size:21px;letter-spacing:-.025em;margin-bottom:5px}.demo p{font-size:15px}.status-note{margin-top:28px;padding:20px 23px;background:#e8eff9;border-left:3px solid var(--blue);border-radius:0 8px 8px 0;color:var(--muted);font-size:15px}.status-note strong{color:var(--ink)}footer{padding:29px 0 35px;color:var(--muted);font-size:13px;display:block}.footer-inner{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-inner .brand{font-size:16px;color:var(--ink)}.image-view{cursor:zoom-in}dialog{padding:14px;border:0;border-radius:12px;max-width:95vw;max-height:95vh;background:white;box-shadow:0 20px 80px #0004}dialog::backdrop{background:#0a172caa;backdrop-filter:blur(3px)}dialog img{max-height:82vh;max-width:89vw;object-fit:contain;margin:auto}dialog button{display:block;margin:0 0 10px auto;border:1px solid var(--line);border-radius:6px;background:white;color:var(--ink);padding:6px 14px;cursor:pointer}a:focus-visible,button:focus-visible,.image-view:focus-visible{outline:3px solid #458dff;outline-offset:5px}
-@media(max-width:820px){.hero{padding:45px 0 30px}.nav-links{gap:15px}.section{padding:55px 0}.design-row,.design-row.reverse,.tele-grid{grid-template-columns:1fr;gap:23px}.design-row.reverse .design-visual{order:0}.design-row{margin:25px 0 45px}.design-visual{min-height:280px}.overview-grid{gap:20px}.technical-detail{grid-template-columns:1fr}.tele-grid{gap:22px}.hero-visual{padding:0 0 15px}.hero-labels{margin-top:0}.footer-inner{align-items:start;flex-direction:column;gap:9px}}
-@media(max-width:550px){header{height:auto;position:relative}.nav{padding:15px 20px;flex-direction:column;align-items:flex-start;gap:11px}.nav-links{width:100%;justify-content:space-between;gap:9px;font-size:13px}.wrap{padding:0 19px}.hero{padding:33px 0 25px}.lead{margin-top:17px}.hero-visual{margin-top:8px;padding-bottom:8px}.hero-labels{font-size:12px;line-height:1.4}.hero-labels small{display:none}.specbar{margin-top:20px;padding-top:20px}.spec{padding:0 7px}.spec span{font-size:12px;line-height:1.3}.spec strong{font-size:24px}.section{padding:43px 0}.section-head{margin-bottom:22px}.overview-grid{grid-template-columns:1fr;gap:19px}.overview-grid article{padding-bottom:16px;border-bottom:1px solid var(--line)}.overview-grid article:last-child{padding-bottom:0;border:0}.design-visual{min-height:245px;padding:10px 3px;gap:0}.design-visual figure img{height:200px}.wearable-visual{min-height:250px;padding:0}.wearable-visual figure img{height:200px}.wearable-visual figure+figure img{height:245px}.design-copy h3{font-size:25px}.detail{grid-template-columns:95px 1fr;padding:12px;gap:13px}.detail img{width:95px;height:85px}.demo-grid{grid-template-columns:1fr;gap:18px}.demo figcaption{padding:16px}.status-note{padding:16px}.hero-labels span{padding:0 2px}}
-@media(min-width:1050px){.hero{padding:46px 0 31px}h1{font-size:clamp(44px,4.2vw,54px);max-width:1100px}h1 span{display:block}.hero-visual{max-width:800px;margin-top:-5px}.specbar{margin-top:21px;padding-top:20px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.video-link{display:block;position:relative;overflow:hidden;cursor:pointer;background:#273342}.video-link img{display:block;width:100%;transition:filter .2s ease,transform .2s ease}.video-link:hover img,.video-link:focus-visible img{filter:brightness(.85);transform:scale(1.02)}.video-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;background:rgba(19,39,68,.83);border:2px solid rgba(255,255,255,.94);border-radius:50%;box-shadow:0 4px 18px #0c192b44;display:grid;place-items:center;transition:background .2s ease}.video-play::after{content:"";display:block;width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:17px solid white;margin-left:5px}.video-link:hover .video-play,.video-link:focus-visible .video-play{background:var(--blue)}.video-link:focus-visible{outline-offset:-4px}.more-demo-heading{font-size:21px;letter-spacing:-.025em;margin:32px 0 15px}.more-demo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.more-demo{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}.more-demo .video-link img{aspect-ratio:4/3;object-fit:contain}.more-demo .video-play{width:47px;height:47px}.more-demo .video-play::after{border-top-width:8px;border-bottom-width:8px;border-left-width:13px;margin-left:4px}.more-demo figcaption{font-size:14px;line-height:1.4;font-weight:650;padding:13px 14px 15px}.more-demo .video-link{background:#344047}@media(max-width:820px){.more-demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:400px){.more-demo-grid{gap:10px}.more-demo figcaption{padding:10px;font-size:13px}.video-play{width:48px;height:48px}}@media(prefers-reduced-motion:reduce){.video-link img,.video-play{transition:none}}
+
+:root {
+    --ink: #152238;
+    --muted: #5b687c;
+    --blue: #205cbd;
+    --line: #dae2eb;
+    --mist: #f3f6fa;
+    --white: #fff;
+    --width: 1152px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    background: var(--white);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+figure {
+    margin: 0;
+}
+
+button {
+    font: inherit;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+/* Navigation */
+
+header {
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+}
+
+.nav {
+    max-width: var(--width);
+    height: 100%;
+    margin: auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 750;
+    letter-spacing: -.045em;
+    font-size: 19px;
+    white-space: nowrap;
+}
+
+.brand-mark {
+    height: 25px;
+    width: 25px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 3px;
+}
+
+.brand-mark span {
+    display: block;
+    background: var(--blue);
+    width: 5px;
+    border-radius: 2px;
+}
+
+.brand-mark span:nth-child(1) {
+    height: 13px;
+    transform: rotate(-25deg);
+    margin-bottom: 3px;
+}
+
+.brand-mark span:nth-child(2) {
+    height: 23px;
+}
+
+.brand-mark span:nth-child(3) {
+    height: 18px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: var(--blue);
+}
+
+.wrap {
+    max-width: var(--width);
+    margin: auto;
+    padding: 0 24px;
+}
+
+/* Hero */
+
+.hero {
+    padding: 60px 0 44px;
+    text-align: center;
+    background: linear-gradient(180deg,#fff 0%,#f7faff 100%);
+    border-bottom: 1px solid var(--line);
+}
+
+h1 {
+    max-width: 1020px;
+    margin: auto;
+    font-size: clamp(35px,4.7vw,60px);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -.052em;
+    text-wrap: balance;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+.lead {
+    font-size: clamp(17px,1.7vw,20px);
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 770px;
+    margin: 25px auto 0;
+    text-wrap: pretty;
+}
+
+.hero-visual {
+    position: relative;
+    max-width: 870px;
+    margin: 16px auto 0;
+    padding: 0 16px 15px;
+}
+
+.hero-visual img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    filter: drop-shadow(0 12px 14px #1a37531a);
+}
+
+.hero-labels {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+    margin-top: -15px;
+    position: relative;
+    font-weight: 650;
+    font-size: 14px;
+    letter-spacing: -.015em;
+    color: #334764;
+}
+
+.hero-labels span {
+    display: block;
+}
+
+.hero-labels small {
+    display: block;
+    font-weight: 400;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Specifications */
+
+.specbar {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 30px auto 0;
+    max-width: 970px;
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+}
+
+.spec {
+    padding: 0 16px;
+}
+
+.spec + .spec {
+    border-left: 1px solid var(--line);
+}
+
+.spec strong {
+    font-size: clamp(26px,4vw,40px);
+    letter-spacing: -.055em;
+    line-height: 1.1;
+    display: block;
+    color: var(--blue);
+    font-weight: 650;
+}
+
+.spec span {
+    display: block;
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+/* General sections */
+
+.section {
+    padding: 78px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-head {
+    max-width: 800px;
+    margin-bottom: 36px;
+}
+
+.eyebrow {
+    font-size: 13px;
+    letter-spacing: .105em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.section h2 {
+    font-size: clamp(29px,3.5vw,42px);
+    line-height: 1.18;
+    letter-spacing: -.04em;
+    margin-bottom: 14px;
+    font-weight: 730;
+    text-wrap: balance;
+}
+
+.section p {
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+/* Overview */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-top: 1px solid var(--line);
+    gap: 28px;
+    padding-top: 25px;
+}
+
+.overview-grid h3 {
+    font-size: 20px;
+    line-height: 1.25;
+    margin-bottom: 9px;
+    letter-spacing: -.025em;
+}
+
+.overview-grid p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Hardware */
+
+.hardware {
+    background: #f8fafc;
+}
+
+.design-row {
+    display: grid;
+    grid-template-columns: 1.18fr 1fr;
+    gap: 55px;
+    align-items: center;
+    margin: 35px 0 62px;
+}
+
+.design-row:last-child {
+    margin-bottom: 0;
+}
+
+.design-row.reverse {
+    grid-template-columns: 1fr 1.18fr;
+}
+
+.design-row.reverse .design-visual {
+    order: 2;
+}
+
+.design-visual {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    gap: 10px;
+    padding: 16px;
+}
+
+.design-visual figure {
+    width: 50%;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.design-visual figure + figure {
+    border-left: 1px solid #edf1f5;
+}
+
+.design-visual figure img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+}
+
+.design-visual figcaption {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 7px;
+}
+
+.wearable-visual {
+    background: linear-gradient(135deg,#fff,#eaf0f7);
+    min-height: 360px;
+    align-items: stretch;
+    padding: 0;
+    gap: 0;
+}
+
+.wearable-visual figure {
+    width: 43%;
+    padding: 15px 10px;
+    align-self: center;
+}
+
+.wearable-visual figure + figure {
+    width: 57%;
+    padding: 0;
+    align-self: end;
+    border: 0;
+    overflow: hidden;
+}
+
+.wearable-visual figure img {
+    height: 290px;
+}
+
+.wearable-visual figure + figure img {
+    height: 345px;
+    width: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.wearable-visual figure + figure figcaption {
+    margin: 0 0 12px;
+}
+
+.design-copy h3 {
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -.035em;
+    margin-bottom: 12px;
+}
+
+.design-copy ul {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.design-copy li {
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 8px 1fr;
+    gap: 13px;
+    padding: 10px 0;
+    font-size: 15px;
+    color: #455268;
+    align-items: baseline;
+}
+
+.design-copy li::before {
+    content: "";
+    height: 6px;
+    width: 6px;
+    background: var(--blue);
+    border-radius: 50%;
+    position: relative;
+    top: -2px;
+}
+
+.design-copy b {
+    color: var(--ink);
+    font-weight: 650;
+}
+
+/* Technical details */
+
+.technical-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 18px;
+    align-items: center;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.detail img {
+    height: 105px;
+    width: 120px;
+    object-fit: contain;
+}
+
+.detail h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.detail p {
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+/* Teleoperation */
+
+.teleoperation {
+    background: #fff;
+}
+
+.tele-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.tele-grid > figure {
+    min-width: 0;
+}
+
+.photo {
+    border-radius: 10px;
+    width: 100%;
+    overflow: hidden;
+    background: #e4eaf1;
+}
+
+.caption {
+    font-size: 14px;
+    color: var(--muted);
+    padding-top: 10px;
+}
+
+.signal-path {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.step {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.step:first-child {
+    padding-top: 0;
+}
+
+.step:last-child {
+    padding-bottom: 0;
+    border: 0;
+}
+
+.step span {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--blue);
+    border: 1px solid #c9ddfa;
+    border-radius: 6px;
+    background: #f0f6ff;
+    display: grid;
+    place-content: center;
+    height: 30px;
+}
+
+.step h3 {
+    font-size: 17px;
+    margin-bottom: 2px;
+    line-height: 1.4;
+}
+
+.step p {
+    font-size: 15px;
+}
+
+/* Demonstrations */
+
+.demo-section {
+    background: #f3f6fa;
+}
+
+.demo-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 24px;
+}
+
+.demo {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.demo figcaption {
+    padding: 20px 22px 23px;
+}
+
+.demo h3 {
+    font-size: 21px;
+    letter-spacing: -.025em;
+    margin-bottom: 5px;
+}
+
+.demo p {
+    font-size: 15px;
+}
+
+.more-demo-heading {
+    font-size: 21px;
+    letter-spacing: -.025em;
+    margin: 32px 0 15px;
+}
+
+.more-demo-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 16px;
+}
+
+.more-demo {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.more-demo figcaption {
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 650;
+    padding: 13px 14px 15px;
+}
+
+/* Local video player */
+
+.clip {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #17212b;
+}
+
+.clip video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    background: #17212b;
+}
+
+.more-demo .clip video {
+    aspect-ratio: 4/3;
+}
+
+.clip video:fullscreen {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.clip label {
+    display: block;
+    background: #fff;
+    color: #152238;
+    padding: 12px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.clip label[hidden] {
+    display: none;
+}
+
+.clip input {
+    display: block;
+    max-width: 100%;
+    margin-top: 6px;
+}
+
+/* Image viewer */
+
+.image-view {
+    cursor: zoom-in;
+}
+
+dialog {
+    padding: 14px;
+    border: 0;
+    border-radius: 12px;
+    max-width: 95vw;
+    max-height: 95vh;
+    background: white;
+    box-shadow: 0 20px 80px #0004;
+}
+
+dialog::backdrop {
+    background: #0a172caa;
+    backdrop-filter: blur(3px);
+}
+
+dialog img {
+    max-height: 82vh;
+    max-width: 89vw;
+    object-fit: contain;
+    margin: auto;
+}
+
+dialog button {
+    display: block;
+    margin: 0 0 10px auto;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: white;
+    color: var(--ink);
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+.image-view:focus-visible {
+    outline: 3px solid #458dff;
+    outline-offset: 5px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 820px) {
+
+    .hero {
+        padding: 45px 0 30px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .design-row,
+    .design-row.reverse,
+    .tele-grid {
+        grid-template-columns: 1fr;
+        gap: 23px;
+    }
+
+    .design-row.reverse .design-visual {
+        order: 0;
+    }
+
+    .design-row {
+        margin: 25px 0 45px;
+    }
+
+    .design-visual {
+        min-height: 280px;
+    }
+
+    .overview-grid {
+        gap: 20px;
+    }
+
+    .technical-detail {
+        grid-template-columns: 1fr;
+    }
+
+    .tele-grid {
+        gap: 22px;
+    }
+
+    .hero-visual {
+        padding: 0 0 15px;
+    }
+
+    .hero-labels {
+        margin-top: 0;
+    }
+
+    .more-demo-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media (max-width: 550px) {
+
+    header {
+        height: auto;
+        position: relative;
+    }
+
+    .nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 11px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 9px;
+        font-size: 13px;
+    }
+
+    .wrap {
+        padding: 0 19px;
+    }
+
+    .hero {
+        padding: 33px 0 25px;
+    }
+
+    .lead {
+        margin-top: 17px;
+    }
+
+    .hero-visual {
+        margin-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .hero-labels {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .hero-labels small {
+        display: none;
+    }
+
+    .hero-labels span {
+        padding: 0 2px;
+    }
+
+    .specbar {
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+
+    .spec {
+        padding: 0 7px;
+    }
+
+    .spec span {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+
+    .spec strong {
+        font-size: 24px;
+    }
+
+    .section {
+        padding: 43px 0;
+    }
+
+    .section-head {
+        margin-bottom: 22px;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .overview-grid article {
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .overview-grid article:last-child {
+        padding-bottom: 0;
+        border: 0;
+    }
+
+    .design-visual {
+        min-height: 245px;
+        padding: 10px 3px;
+        gap: 0;
+    }
+
+    .design-visual figure img {
+        height: 200px;
+    }
+
+    .wearable-visual {
+        min-height: 250px;
+        padding: 0;
+    }
+
+    .wearable-visual figure img {
+        height: 200px;
+    }
+
+    .wearable-visual figure + figure img {
+        height: 245px;
+    }
+
+    .design-copy h3 {
+        font-size: 25px;
+    }
+
+    .detail {
+        grid-template-columns: 95px 1fr;
+        padding: 12px;
+        gap: 13px;
+    }
+
+    .detail img {
+        width: 95px;
+        height: 85px;
+    }
+
+    .demo-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .demo figcaption {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .more-demo-grid {
+        gap: 10px;
+    }
+
+    .more-demo figcaption {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 1050px) {
+
+    .hero {
+        padding: 46px 0 31px;
+    }
+
+    h1 {
+        font-size: clamp(44px,4.2vw,54px);
+        max-width: 1100px;
+    }
+
+    h1 span {
+        display: block;
+    }
+
+    .hero-visual {
+        max-width: 800px;
+        margin-top: -5px;
+    }
+
+    .specbar {
+        margin-top: 21px;
+        padding-top: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 </style>
 </head>
+
 <body>
-<header><nav class="nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>Wearable Dexterity</a><div class="nav-links"><a href="#overview">Overview</a><a href="#design">System Design</a><a href="#teleoperation">Teleoperation</a><a href="#demos">Demonstrations</a></div></nav></header>
+
+<!-- Navigation -->
+
+<header>
+    <nav class="nav" aria-label="Main navigation">
+
+        <a class="brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+            Wearable Dexterity
+        </a>
+
+        <div class="nav-links">
+            <a href="#overview">Overview</a>
+            <a href="#design">System Design</a>
+            <a href="#teleoperation">Teleoperation</a>
+            <a href="#demos">Demonstrations</a>
+        </div>
+
+    </nav>
+</header>
+
 <main id="top">
-<section class="hero"><div class="wrap">
-<h1>Three-Fingered Co-Design Dexterous Hand <span>Universal Manipulation Interface</span></h1>
-<p class="lead">A compact robotic hand and kinematically matched wearable exoskeleton, co-designed for intuitive teleoperation and dexterous in-hand manipulation.</p>
-<figure class="hero-visual"><img src="assets/cover.png" alt="Three-finger robotic hand, matching wearable exoskeleton and human hand side by side"><figcaption class="hero-labels"><span>Dexterous hand<small>Robotic end effector</small></span><span>Wearable exoskeleton<small>Motion capture interface</small></span><span>Human hand<small>Natural control</small></span></figcaption></figure>
-<div class="specbar"><div class="spec"><strong>8 DOF</strong><span>Matched joint topology</span></div><div class="spec"><strong>100 Hz</strong><span>Whole-hand control</span></div><div class="spec"><strong>≈ ¥5,000</strong><span>Combined hardware BOM</span></div></div>
-</div></section>
-<section class="section" id="overview"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Overview</div><h2>Designed together, not adapted afterward.</h2><p>Conventional dexterous hands often trade off size, articulation, and cost. Mapping human motion to a differently shaped robot can also introduce errors during fine manipulation. This project approaches both challenges through the co-design of a robotic hand and its wearable control interface.</p></div>
-<div class="overview-grid"><article><h3>Human-scale design</h3><p>Three fingers and eight independent joints target essential manipulation motions in a compact form factor.</p></article><article><h3>One-to-one mapping</h3><p>A shared kinematic topology enables direct joint-angle copying without a retargeting solver.</p></article><article><h3>Low-cost, modular platform</h3><p>The two devices are designed around reusable modules and affordable components for research and development.</p></article></div>
-</div></section>
-<section class="section hardware" id="design"><div class="wrap">
-<div class="section-head"><div class="eyebrow">System design</div><h2>Two devices. One kinematic architecture.</h2><p>The hand and wearable interface share a three-finger, eight-degree-of-freedom configuration.</p></div>
-<div class="design-row"><div class="design-visual">
-<figure><img class="image-view" tabindex="0" role="button" src="assets/joints.png" alt="CAD model of the dexterous hand with eight joints" loading="lazy"><figcaption>Mechanical design</figcaption></figure>
-<figure><img class="image-view" tabindex="0" role="button" src="assets/hand.png" alt="Assembled three-finger robotic hand" loading="lazy"><figcaption>Physical prototype</figcaption></figure>
-</div><div class="design-copy"><h3>Three-finger dexterous hand</h3><p>Iterative passive 3D-printed prototypes were used to evaluate a task-defined motion set before the final 8-DOF configuration was selected.</p><ul><li><span><b>8 DOF:</b> thumb (3), index finger (3), middle finger (2)</span></li><li><span><b>Actuation:</b> eight HL3606 force-control servos with bevel-gear transmissions</span></li><li><span><b>Structure:</b> CNC-machined 6061 aluminum</span></li><li><span><b>Contact:</b> soft silicone fingertips for passive compliance</span></li></ul></div></div>
-<div class="design-row reverse"><div class="design-visual wearable-visual">
-<figure><img class="image-view" tabindex="0" role="button" src="assets/exo.png" alt="Wearable exoskeleton prototype without hand" loading="lazy"><figcaption>Exoskeleton</figcaption></figure>
-<figure><img class="image-view" tabindex="0" role="button" src="assets/worn.png" alt="Exoskeleton worn on a human hand" loading="lazy"><figcaption>Worn on the hand</figcaption></figure>
-</div><div class="design-copy"><h3>Wearable exoskeleton</h3><p>A lightweight interface measures the operator’s joint motion while preserving a natural hand posture. Eight identical rotation modules simplify mechanical iteration and assembly.</p><ul><li><span><b>Sensing:</b> eight MT6701 14-bit magnetic absolute encoders</span></li><li><span><b>Wearability:</b> flexible TPU 95A finger rings and sleeves</span></li><li><span><b>Electronics:</b> RDK X5 controller and I²C channel selection</span></li><li><span><b>Output:</b> eight joint angles published via ROS 2 at 100 Hz</span></li></ul></div></div>
-<div class="technical-detail"><article class="detail"><img class="image-view" tabindex="0" role="button" src="assets/gears.png" alt="Close-up of servo and bevel gears" loading="lazy"><div><h3>Direct actuation</h3><p>Bevel gears transmit motor torque within the compact hand structure.</p></div></article><article class="detail"><img class="image-view" tabindex="0" role="button" src="assets/module.png" alt="Exploded view of wearable rotation module" loading="lazy"><div><h3>Reusable rotation module</h3><p>A magnetic encoder, permanent magnet and bearing form a self-contained joint unit.</p></div></article></div>
-</div></section>
-<section class="section teleoperation" id="teleoperation"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Teleoperation</div><h2>From human motion to robot motion.</h2><p>The wearable interface and physical hand operate together with a MuJoCo simulation through ROS 2, using direct joint-level commands.</p></div>
-<div class="tele-grid"><figure><div class="photo"><a class="video-link" href="https://pan.baidu.com/s/1pkzcPE3UZPq5n8Qrj60CDA" target="_blank" rel="noopener noreferrer" aria-label="Watch synchronized teleoperation (opens in a new tab)"><img src="assets/teleoperation.png" alt="Operator wearing exoskeleton controls robotic hand and MuJoCo simulation" loading="lazy"><span class="video-play" aria-hidden="true"></span></a></div><figcaption class="caption">Synchronized teleoperation of the real robot and its simulated model.</figcaption></figure>
-<div class="signal-path"><article class="step"><span aria-hidden="true">1</span><div><h3>Capture</h3><p>Wearable magnetic encoders measure eight joint angles.</p></div></article><article class="step"><span aria-hidden="true">2</span><div><h3>Communicate</h3><p>ROS 2 publishes joint states at 100 Hz.</p></div></article><article class="step"><span aria-hidden="true">3</span><div><h3>Execute</h3><p>The corresponding joints of the robot and simulation follow the commands directly.</p></div></article></div></div>
-</div></section>
-<section class="section demo-section" id="demos"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Demonstrations</div><h2>Beyond grasping.</h2><p>Physical teleoperation demonstrations show object manipulation enabled by the shared hand architecture.</p></div>
-<div class="demo-grid"><figure class="demo"><a class="video-link" href="https://pan.baidu.com/s/1LO-qpk695cOYfo_HCyH-ww" target="_blank" rel="noopener noreferrer" aria-label="Watch cube flipping (opens in a new tab)"><img src="assets/flipping.png" alt="Robot manipulating a Rubik’s Cube under wearable teleoperation" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption><h3>Cube flipping</h3><p>Controlled finger motions flip a Rubik’s Cube in the robotic hand.</p></figcaption></figure><figure class="demo"><a class="video-link" href="https://pan.baidu.com/s/1-aKqJTHhwsPRuLW3rugehA" target="_blank" rel="noopener noreferrer" aria-label="Watch in-hand reorientation (opens in a new tab)"><img src="assets/reorientation.png" alt="Robot reorienting a small purple block" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption><h3>In-hand reorientation</h3><p>Coordinated finger movements change the orientation of a grasped block.</p></figcaption></figure></div>
-<h3 class="more-demo-heading">Additional demonstrations</h3><div class="more-demo-grid"><figure class="more-demo"><a class="video-link" href="https://pan.baidu.com/s/1NKo0wf-QasSbvBdtZsSU6Q" target="_blank" rel="noopener noreferrer" aria-label="Watch Eight-degree-of-freedom motion (opens in a new tab)"><img src="assets/dof-demo.png" alt="Physical robotic hand demonstrating a joint pose" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption>Eight-degree-of-freedom motion</figcaption></figure><figure class="more-demo"><a class="video-link" href="https://pan.baidu.com/s/1xqTmZpOvYQNpL1FhwURPkw" target="_blank" rel="noopener noreferrer" aria-label="Watch Endurance test (opens in a new tab)"><img src="assets/endurance-demo.png" alt="Robotic hand beside a laptop running the endurance test" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption>Endurance test</figcaption></figure><figure class="more-demo"><a class="video-link" href="https://pan.baidu.com/s/1SeoacyFofh6ieRtikRzqOg" target="_blank" rel="noopener noreferrer" aria-label="Watch Joint-angle visualization (opens in a new tab)"><img src="assets/exo-visualization-demo.png" alt="Wearable exoskeleton joint angles displayed in PlotJuggler" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption>Joint-angle visualization</figcaption></figure><figure class="more-demo"><a class="video-link" href="https://pan.baidu.com/s/1KJstGzDaT748VyrNQkcXgA" target="_blank" rel="noopener noreferrer" aria-label="Watch Fingertip contact validation (opens in a new tab)"><img src="assets/pinch-demo.png" alt="Matching fingertip contact on the robotic hand and wearable exoskeleton" loading="lazy"><span class="video-play" aria-hidden="true"></span></a><figcaption>Fingertip contact validation</figcaption></figure></div>
-</div></section>
+
+<!-- Hero -->
+
+<section class="hero">
+    <div class="wrap">
+
+        <h1>
+            Three-Fingered Co-Design Dexterous Hand
+            <span>Universal Manipulation Interface</span>
+        </h1>
+
+        <p class="lead">
+            A compact robotic hand and kinematically matched wearable
+            exoskeleton, co-designed for intuitive teleoperation and
+            dexterous in-hand manipulation.
+        </p>
+
+        <figure class="hero-visual">
+
+            <img
+                src="assets/cover.png"
+                alt="Three-finger robotic hand, matching wearable exoskeleton and human hand side by side"
+            >
+
+            <figcaption class="hero-labels">
+
+                <span>
+                    Dexterous hand
+                    <small>Robotic end effector</small>
+                </span>
+
+                <span>
+                    Wearable exoskeleton
+                    <small>Motion capture interface</small>
+                </span>
+
+                <span>
+                    Human hand
+                    <small>Natural control</small>
+                </span>
+
+            </figcaption>
+
+        </figure>
+
+        <div class="specbar">
+
+            <div class="spec">
+                <strong>8 DOF</strong>
+                <span>Matched joint topology</span>
+            </div>
+
+            <div class="spec">
+                <strong>100 Hz</strong>
+                <span>Whole-hand control</span>
+            </div>
+
+            <div class="spec">
+                <strong>≈ ¥5,000</strong>
+                <span>Combined hardware BOM</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Overview -->
+
+<section class="section" id="overview">
+    <div class="wrap">
+
+        <div class="section-head">
+
+            <div class="eyebrow">Overview</div>
+
+            <h2>Designed together, not adapted afterward.</h2>
+
+            <p>
+                Conventional dexterous hands often trade off size,
+                articulation, and cost. Mapping human motion to a
+                differently shaped robot can also introduce errors
+                during fine manipulation. This project approaches
+                both challenges through the co-design of a robotic
+                hand and its wearable control interface.
+            </p>
+
+        </div>
+
+        <div class="overview-grid">
+
+            <article>
+                <h3>Human-scale design</h3>
+                <p>
+                    Three fingers and eight independent joints target
+                    essential manipulation motions in a compact form factor.
+                </p>
+            </article>
+
+            <article>
+                <h3>One-to-one mapping</h3>
+                <p>
+                    A shared kinematic topology enables direct joint-angle
+                    copying without a retargeting solver.
+                </p>
+            </article>
+
+            <article>
+                <h3>Low-cost, modular platform</h3>
+                <p>
+                    The two devices are designed around reusable modules
+                    and affordable components for research and development.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- System Design -->
+
+<section class="section hardware" id="design">
+    <div class="wrap">
+
+        <div class="section-head">
+
+            <div class="eyebrow">System design</div>
+
+            <h2>Two devices. One kinematic architecture.</h2>
+
+            <p>
+                The hand and wearable interface share a three-finger,
+                eight-degree-of-freedom configuration.
+            </p>
+
+        </div>
+
+        <!-- Dexterous Hand -->
+
+        <div class="design-row">
+
+            <div class="design-visual">
+
+                <figure>
+
+                    <img
+                        class="image-view"
+                        tabindex="0"
+                        role="button"
+                        src="assets/joints.png"
+                        alt="CAD model of the dexterous hand with eight joints"
+                        loading="lazy"
+                    >
+
+                    <figcaption>Mechanical design</figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img
+                        class="image-view"
+                        tabindex="0"
+                        role="button"
+                        src="assets/hand.png"
+                        alt="Assembled three-finger robotic hand"
+                        loading="lazy"
+                    >
+
+                    <figcaption>Physical prototype</figcaption>
+
+                </figure>
+
+            </div>
+
+            <div class="design-copy">
+
+                <h3>Three-finger dexterous hand</h3>
+
+                <p>
+                    Iterative passive 3D-printed prototypes were used
+                    to evaluate a task-defined motion set before the
+                    final 8-DOF configuration was selected.
+                </p>
+
+                <ul>
+
+                    <li>
+                        <span>
+                            <b>8 DOF:</b>
+                            thumb (3), index finger (3), middle finger (2)
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Actuation:</b>
+                            eight HL3606 force-control servos with bevel-gear transmissions
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Structure:</b>
+                            CNC-machined 6061 aluminum
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Contact:</b>
+                            soft silicone fingertips for passive compliance
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Wearable Exoskeleton -->
+
+        <div class="design-row reverse">
+
+            <div class="design-visual wearable-visual">
+
+                <figure>
+
+                    <img
+                        class="image-view"
+                        tabindex="0"
+                        role="button"
+                        src="assets/exo.png"
+                        alt="Wearable exoskeleton prototype without hand"
+                        loading="lazy"
+                    >
+
+                    <figcaption>Exoskeleton</figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img
+                        class="image-view"
+                        tabindex="0"
+                        role="button"
+                        src="assets/worn.png"
+                        alt="Exoskeleton worn on a human hand"
+                        loading="lazy"
+                    >
+
+                    <figcaption>Worn on the hand</figcaption>
+
+                </figure>
+
+            </div>
+
+            <div class="design-copy">
+
+                <h3>Wearable exoskeleton</h3>
+
+                <p>
+                    A lightweight interface measures the operator’s
+                    joint motion while preserving a natural hand posture.
+                    Eight identical rotation modules simplify mechanical
+                    iteration and assembly.
+                </p>
+
+                <ul>
+
+                    <li>
+                        <span>
+                            <b>Sensing:</b>
+                            eight MT6701 14-bit magnetic absolute encoders
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Wearability:</b>
+                            flexible TPU 95A finger rings and sleeves
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Electronics:</b>
+                            RDK X5 controller and I²C channel selection
+                        </span>
+                    </li>
+
+                    <li>
+                        <span>
+                            <b>Output:</b>
+                            eight joint angles published via ROS 2 at 100 Hz
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Technical Details -->
+
+        <div class="technical-detail">
+
+            <article class="detail">
+
+                <img
+                    class="image-view"
+                    tabindex="0"
+                    role="button"
+                    src="assets/gears.png"
+                    alt="Close-up of servo and bevel gears"
+                    loading="lazy"
+                >
+
+                <div>
+
+                    <h3>Direct actuation</h3>
+
+                    <p>
+                        Bevel gears transmit motor torque within the
+                        compact hand structure.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="detail">
+
+                <img
+                    class="image-view"
+                    tabindex="0"
+                    role="button"
+                    src="assets/module.png"
+                    alt="Exploded view of wearable rotation module"
+                    loading="lazy"
+                >
+
+                <div>
+
+                    <h3>Reusable rotation module</h3>
+
+                    <p>
+                        A magnetic encoder, permanent magnet and bearing
+                        form a self-contained joint unit.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Teleoperation -->
+
+<section class="section teleoperation" id="teleoperation">
+    <div class="wrap">
+
+        <div class="section-head">
+
+            <div class="eyebrow">Teleoperation</div>
+
+            <h2>From human motion to robot motion.</h2>
+
+            <p>
+                The wearable interface and physical hand operate
+                together with a MuJoCo simulation through ROS 2,
+                using direct joint-level commands.
+            </p>
+
+        </div>
+
+        <div class="tele-grid">
+
+            <figure>
+
+                <div class="photo">
+
+                    <!-- Video 1: Teleoperation -->
+
+                    <div class="clip">
+
+                        <video
+                            controls
+                            playsinline
+                            preload="none"
+                            poster="assets/teleoperation.png"
+                            src="assets/teleoperation.mp4"
+                            aria-label="Synchronized teleoperation"
+                        >
+                            Your browser does not support HTML5 video.
+                        </video>
+
+                        <label hidden>
+                            Cannot play teleoperation.mp4.
+                            Choose a local video.
+                            <input type="file" accept="video/*">
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <figcaption class="caption">
+                    Synchronized teleoperation of the real robot
+                    and its simulated model.
+                </figcaption>
+
+            </figure>
+
+            <div class="signal-path">
+
+                <article class="step">
+
+                    <span aria-hidden="true">1</span>
+
+                    <div>
+
+                        <h3>Capture</h3>
+
+                        <p>
+                            Wearable magnetic encoders measure eight joint angles.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="step">
+
+                    <span aria-hidden="true">2</span>
+
+                    <div>
+
+                        <h3>Communicate</h3>
+
+                        <p>
+                            ROS 2 publishes joint states at 100 Hz.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="step">
+
+                    <span aria-hidden="true">3</span>
+
+                    <div>
+
+                        <h3>Execute</h3>
+
+                        <p>
+                            The corresponding joints of the robot and
+                            simulation follow the commands directly.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Demonstrations -->
+
+<section class="section demo-section" id="demos">
+    <div class="wrap">
+
+        <div class="section-head">
+
+            <div class="eyebrow">Demonstrations</div>
+
+            <h2>Beyond grasping.</h2>
+
+            <p>
+                Physical teleoperation demonstrations show object
+                manipulation enabled by the shared hand architecture.
+            </p>
+
+        </div>
+
+        <div class="demo-grid">
+
+            <!-- Video 2: Cube Flipping -->
+
+            <figure class="demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/flipping.png"
+                        src="assets/flipping.mp4"
+                        aria-label="Cube flipping"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play flipping.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+
+                    <h3>Cube flipping</h3>
+
+                    <p>
+                        Controlled finger motions flip a Rubik’s Cube
+                        in the robotic hand.
+                    </p>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- Video 3: In-hand Reorientation -->
+
+            <figure class="demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/reorientation.png"
+                        src="assets/reorientation.mp4"
+                        aria-label="In-hand reorientation"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play reorientation.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+
+                    <h3>In-hand reorientation</h3>
+
+                    <p>
+                        Coordinated finger movements change the
+                        orientation of a grasped block.
+                    </p>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+        <!-- Additional Demonstrations -->
+
+        <h3 class="more-demo-heading">
+            Additional demonstrations
+        </h3>
+
+        <div class="more-demo-grid">
+
+            <!-- Video 4: DOF Demo -->
+
+            <figure class="more-demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/dof-demo.png"
+                        src="assets/dof-demo.mp4"
+                        aria-label="Eight-degree-of-freedom motion"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play dof-demo.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+                    Eight-degree-of-freedom motion
+                </figcaption>
+
+            </figure>
+
+            <!-- Video 5: Endurance Test -->
+
+            <figure class="more-demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/endurance-demo.png"
+                        src="assets/endurance-demo.mp4"
+                        aria-label="Endurance test"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play endurance-demo.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+                    Endurance test
+                </figcaption>
+
+            </figure>
+
+            <!-- Video 6: Joint-angle Visualization -->
+
+            <figure class="more-demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/exo-visualization-demo.png"
+                        src="assets/exo-visualization-demo.mp4"
+                        aria-label="Joint-angle visualization"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play exo-visualization-demo.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+                    Joint-angle visualization
+                </figcaption>
+
+            </figure>
+
+            <!-- Video 7: Fingertip Contact -->
+
+            <figure class="more-demo">
+
+                <div class="clip">
+
+                    <video
+                        controls
+                        playsinline
+                        preload="none"
+                        poster="assets/pinch-demo.png"
+                        src="assets/pinch-demo.mp4"
+                        aria-label="Fingertip contact validation"
+                    >
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <label hidden>
+                        Cannot play pinch-demo.mp4.
+                        Choose a local video.
+                        <input type="file" accept="video/*">
+                    </label>
+
+                </div>
+
+                <figcaption>
+                    Fingertip contact validation
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </div>
+</section>
+
 </main>
-<dialog id="viewer" aria-label="Expanded project image"><button type="button" id="close-view">Close</button><img id="expanded" alt=""></dialog>
+
+<!-- Image Viewer -->
+
+<dialog id="viewer" aria-label="Expanded project image">
+
+    <button type="button" id="close-view">
+        Close
+    </button>
+
+    <img id="expanded" alt="">
+
+</dialog>
+
 <script>
-const viewer=document.getElementById('viewer'),expanded=document.getElementById('expanded'),close=document.getElementById('close-view');
-function view(img){expanded.src=img.src;expanded.alt=img.alt;viewer.showModal();close.focus()}
-document.querySelectorAll('.image-view').forEach(img=>{img.addEventListener('click',()=>view(img));img.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();view(img)}})});
-close.addEventListener('click',()=>viewer.close());viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()})
+
+/* Image zoom functionality */
+
+const viewer = document.getElementById("viewer");
+const expanded = document.getElementById("expanded");
+const closeButton = document.getElementById("close-view");
+
+function view(img) {
+
+    expanded.src = img.src;
+    expanded.alt = img.alt;
+
+    viewer.showModal();
+    closeButton.focus();
+
+}
+
+document.querySelectorAll(".image-view").forEach(img => {
+
+    img.addEventListener("click", () => {
+        view(img);
+    });
+
+    img.addEventListener("keydown", event => {
+
+        if (event.key === "Enter" || event.key === " ") {
+
+            event.preventDefault();
+            view(img);
+
+        }
+
+    });
+
+});
+
+closeButton.addEventListener("click", () => {
+    viewer.close();
+});
+
+viewer.addEventListener("click", event => {
+
+    if (event.target === viewer) {
+        viewer.close();
+    }
+
+});
+
+
+/* Local video playback */
+
+document.querySelectorAll(".clip").forEach(clip => {
+
+    const video = clip.querySelector("video");
+    const prompt = clip.querySelector("label");
+    const input = clip.querySelector("input");
+
+    let localURL;
+
+    // Show file selector when the video cannot be loaded.
+
+    video.addEventListener("error", () => {
+        prompt.hidden = false;
+    });
+
+    if (video.error) {
+        prompt.hidden = false;
+    }
+
+    // Allow the user to manually select a local video.
+
+    input.addEventListener("change", () => {
+
+        const file = input.files[0];
+
+        if (!file) return;
+
+        if (localURL) {
+            URL.revokeObjectURL(localURL);
+        }
+
+        localURL = URL.createObjectURL(file);
+
+        video.src = localURL;
+
+        prompt.hidden = true;
+
+        video.load();
+
+        video.play().catch(() => {
+            prompt.hidden = false;
+        });
+
+        input.value = "";
+
+    });
+
+    // Automatically pause other videos when a new video starts.
+
+    video.addEventListener("play", () => {
+
+        document.querySelectorAll("video").forEach(otherVideo => {
+
+            if (otherVideo !== video) {
+                otherVideo.pause();
+            }
+
+        });
+
+    });
+
+});
+
 </script>
+
 </body>
 </html>
