@@ -1,10 +1,14 @@
 <!doctype html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8fafc">
-<meta name="description" content="A compact three-finger robotic hand and a kinematically matched wearable exoskeleton for direct, retargeting-free dexterous manipulation.">
+
+<meta name="description"
+content="A compact three-finger robotic hand and a kinematically matched wearable exoskeleton for direct, retargeting-free dexterous manipulation.">
 
 <title>Three-Fingered Co-Design Dexterous Hand Universal Manipulation Interface</title>
 
@@ -61,7 +65,9 @@ h1, h2, h3, p {
     margin: 0;
 }
 
-/* Navigation */
+/* =========================
+   Navigation
+========================= */
 
 header {
     height: 70px;
@@ -143,7 +149,9 @@ header {
     padding: 0 24px;
 }
 
-/* Hero */
+/* =========================
+   Hero
+========================= */
 
 .hero {
     padding: 60px 0 44px;
@@ -212,7 +220,9 @@ h1 span {
     color: var(--muted);
 }
 
-/* Specifications */
+/* =========================
+   Specifications
+========================= */
 
 .specbar {
     display: grid;
@@ -247,7 +257,9 @@ h1 span {
     margin-top: 7px;
 }
 
-/* General sections */
+/* =========================
+   General Sections
+========================= */
 
 .section {
     padding: 78px 0;
@@ -282,7 +294,9 @@ h1 span {
     text-wrap: pretty;
 }
 
-/* Overview */
+/* =========================
+   Overview
+========================= */
 
 .overview-grid {
     display: grid;
@@ -304,7 +318,9 @@ h1 span {
     line-height: 1.7;
 }
 
-/* Hardware */
+/* =========================
+   Hardware Design
+========================= */
 
 .hardware {
     background: #f8fafc;
@@ -446,7 +462,9 @@ h1 span {
     font-weight: 650;
 }
 
-/* Technical details */
+/* =========================
+   Technical Details
+========================= */
 
 .technical-detail {
     display: grid;
@@ -482,7 +500,9 @@ h1 span {
     line-height: 1.55;
 }
 
-/* Teleoperation */
+/* =========================
+   Teleoperation
+========================= */
 
 .teleoperation {
     background: #fff;
@@ -558,7 +578,9 @@ h1 span {
     font-size: 15px;
 }
 
-/* Demonstrations */
+/* =========================
+   Demonstrations
+========================= */
 
 .demo-section {
     background: #f3f6fa;
@@ -619,7 +641,9 @@ h1 span {
     padding: 13px 14px 15px;
 }
 
-/* Local video player */
+/* =========================
+   Video Player
+========================= */
 
 .clip {
     position: relative;
@@ -667,7 +691,9 @@ h1 span {
     margin-top: 6px;
 }
 
-/* Image viewer */
+/* =========================
+   Image Viewer
+========================= */
 
 .image-view {
     cursor: zoom-in;
@@ -713,7 +739,9 @@ button:focus-visible,
     outline-offset: 5px;
 }
 
-/* Responsive layout */
+/* =========================
+   Responsive Design
+========================= */
 
 @media (max-width: 820px) {
 
@@ -952,45 +980,59 @@ button:focus-visible,
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
 }
 
 </style>
+
 </head>
 
 <body>
 
-<!-- Navigation -->
+<!-- =========================
+     Navigation
+========================= -->
 
 <header>
+
     <nav class="nav" aria-label="Main navigation">
 
         <a class="brand" href="#top">
+
             <span class="brand-mark" aria-hidden="true">
                 <span></span>
                 <span></span>
                 <span></span>
             </span>
+
             Wearable Dexterity
+
         </a>
 
         <div class="nav-links">
+
             <a href="#overview">Overview</a>
             <a href="#design">System Design</a>
             <a href="#teleoperation">Teleoperation</a>
             <a href="#demos">Demonstrations</a>
+
         </div>
 
     </nav>
+
 </header>
 
 <main id="top">
 
-<!-- Hero -->
+<!-- =========================
+     Hero
+========================= -->
 
 <section class="hero">
+
     <div class="wrap">
 
         <h1>
@@ -1052,11 +1094,15 @@ button:focus-visible,
         </div>
 
     </div>
+
 </section>
 
-<!-- Overview -->
+<!-- =========================
+     Overview
+========================= -->
 
 <section class="section" id="overview">
+
     <div class="wrap">
 
         <div class="section-head">
@@ -1079,37 +1125,50 @@ button:focus-visible,
         <div class="overview-grid">
 
             <article>
+
                 <h3>Human-scale design</h3>
+
                 <p>
                     Three fingers and eight independent joints target
                     essential manipulation motions in a compact form factor.
                 </p>
+
             </article>
 
             <article>
+
                 <h3>One-to-one mapping</h3>
+
                 <p>
                     A shared kinematic topology enables direct joint-angle
                     copying without a retargeting solver.
                 </p>
+
             </article>
 
             <article>
+
                 <h3>Low-cost, modular platform</h3>
+
                 <p>
                     The two devices are designed around reusable modules
                     and affordable components for research and development.
                 </p>
+
             </article>
 
         </div>
 
     </div>
+
 </section>
 
-<!-- System Design -->
+<!-- =========================
+     System Design
+========================= -->
 
 <section class="section hardware" id="design">
+
     <div class="wrap">
 
         <div class="section-head">
@@ -1142,7 +1201,9 @@ button:focus-visible,
                         loading="lazy"
                     >
 
-                    <figcaption>Mechanical design</figcaption>
+                    <figcaption>
+                        Mechanical design
+                    </figcaption>
 
                 </figure>
 
@@ -1157,7 +1218,9 @@ button:focus-visible,
                         loading="lazy"
                     >
 
-                    <figcaption>Physical prototype</figcaption>
+                    <figcaption>
+                        Physical prototype
+                    </figcaption>
 
                 </figure>
 
@@ -1185,7 +1248,8 @@ button:focus-visible,
                     <li>
                         <span>
                             <b>Actuation:</b>
-                            eight HL3606 force-control servos with bevel-gear transmissions
+                            eight HL3606 force-control servos with
+                            bevel-gear transmissions
                         </span>
                     </li>
 
@@ -1226,7 +1290,9 @@ button:focus-visible,
                         loading="lazy"
                     >
 
-                    <figcaption>Exoskeleton</figcaption>
+                    <figcaption>
+                        Exoskeleton
+                    </figcaption>
 
                 </figure>
 
@@ -1241,7 +1307,9 @@ button:focus-visible,
                         loading="lazy"
                     >
 
-                    <figcaption>Worn on the hand</figcaption>
+                    <figcaption>
+                        Worn on the hand
+                    </figcaption>
 
                 </figure>
 
@@ -1349,11 +1417,15 @@ button:focus-visible,
         </div>
 
     </div>
+
 </section>
 
-<!-- Teleoperation -->
+<!-- =========================
+     Teleoperation
+========================= -->
 
 <section class="section teleoperation" id="teleoperation">
+
     <div class="wrap">
 
         <div class="section-head">
@@ -1385,14 +1457,14 @@ button:focus-visible,
                             playsinline
                             preload="none"
                             poster="assets/teleoperation.png"
-                            src="assets/teleoperation.mp4"
+                            src="videos/teleoperation.mp4"
                             aria-label="Synchronized teleoperation"
                         >
                             Your browser does not support HTML5 video.
                         </video>
 
                         <label hidden>
-                            Cannot play teleoperation.mp4.
+                            Cannot play videos/teleoperation.mp4.
                             Choose a local video.
                             <input type="file" accept="video/*">
                         </label>
@@ -1402,8 +1474,10 @@ button:focus-visible,
                 </div>
 
                 <figcaption class="caption">
+
                     Synchronized teleoperation of the real robot
                     and its simulated model.
+
                 </figcaption>
 
             </figure>
@@ -1464,11 +1538,15 @@ button:focus-visible,
         </div>
 
     </div>
+
 </section>
 
-<!-- Demonstrations -->
+<!-- =========================
+     Demonstrations
+========================= -->
 
 <section class="section demo-section" id="demos">
+
     <div class="wrap">
 
         <div class="section-head">
@@ -1497,14 +1575,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/flipping.png"
-                        src="assets/flipping.mp4"
+                        src="videos/flipping.mp4"
                         aria-label="Cube flipping"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play flipping.mp4.
+                        Cannot play videos/flipping.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1535,14 +1613,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/reorientation.png"
-                        src="assets/reorientation.mp4"
+                        src="videos/reorientation.mp4"
                         aria-label="In-hand reorientation"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play reorientation.mp4.
+                        Cannot play videos/reorientation.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1572,7 +1650,7 @@ button:focus-visible,
 
         <div class="more-demo-grid">
 
-            <!-- Video 4: DOF Demo -->
+            <!-- Video 4: Eight DOF Motion -->
 
             <figure class="more-demo">
 
@@ -1583,14 +1661,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/dof-demo.png"
-                        src="assets/dof-demo.mp4"
+                        src="videos/dof-demo.mp4"
                         aria-label="Eight-degree-of-freedom motion"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play dof-demo.mp4.
+                        Cannot play videos/dof-demo.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1614,14 +1692,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/endurance-demo.png"
-                        src="assets/endurance-demo.mp4"
+                        src="videos/endurance-demo.mp4"
                         aria-label="Endurance test"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play endurance-demo.mp4.
+                        Cannot play videos/endurance-demo.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1645,14 +1723,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/exo-visualization-demo.png"
-                        src="assets/exo-visualization-demo.mp4"
+                        src="videos/exo-visualization-demo.mp4"
                         aria-label="Joint-angle visualization"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play exo-visualization-demo.mp4.
+                        Cannot play videos/exo-visualization-demo.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1665,7 +1743,7 @@ button:focus-visible,
 
             </figure>
 
-            <!-- Video 7: Fingertip Contact -->
+            <!-- Video 7: Fingertip Contact Validation -->
 
             <figure class="more-demo">
 
@@ -1676,14 +1754,14 @@ button:focus-visible,
                         playsinline
                         preload="none"
                         poster="assets/pinch-demo.png"
-                        src="assets/pinch-demo.mp4"
+                        src="videos/pinch-demo.mp4"
                         aria-label="Fingertip contact validation"
                     >
                         Your browser does not support HTML5 video.
                     </video>
 
                     <label hidden>
-                        Cannot play pinch-demo.mp4.
+                        Cannot play videos/pinch-demo.mp4.
                         Choose a local video.
                         <input type="file" accept="video/*">
                     </label>
@@ -1699,11 +1777,14 @@ button:focus-visible,
         </div>
 
     </div>
+
 </section>
 
 </main>
 
-<!-- Image Viewer -->
+<!-- =========================
+     Image Viewer
+========================= -->
 
 <dialog id="viewer" aria-label="Expanded project image">
 
@@ -1717,7 +1798,9 @@ button:focus-visible,
 
 <script>
 
-/* Image zoom functionality */
+/* =========================
+   Image Zoom
+========================= */
 
 const viewer = document.getElementById("viewer");
 const expanded = document.getElementById("expanded");
@@ -1729,6 +1812,7 @@ function view(img) {
     expanded.alt = img.alt;
 
     viewer.showModal();
+
     closeButton.focus();
 
 }
@@ -1736,7 +1820,9 @@ function view(img) {
 document.querySelectorAll(".image-view").forEach(img => {
 
     img.addEventListener("click", () => {
+
         view(img);
+
     });
 
     img.addEventListener("keydown", event => {
@@ -1744,6 +1830,7 @@ document.querySelectorAll(".image-view").forEach(img => {
         if (event.key === "Enter" || event.key === " ") {
 
             event.preventDefault();
+
             view(img);
 
         }
@@ -1753,19 +1840,25 @@ document.querySelectorAll(".image-view").forEach(img => {
 });
 
 closeButton.addEventListener("click", () => {
+
     viewer.close();
+
 });
 
 viewer.addEventListener("click", event => {
 
     if (event.target === viewer) {
+
         viewer.close();
+
     }
 
 });
 
 
-/* Local video playback */
+/* =========================
+   Video Playback
+========================= */
 
 document.querySelectorAll(".clip").forEach(clip => {
 
@@ -1775,17 +1868,27 @@ document.querySelectorAll(".clip").forEach(clip => {
 
     let localURL;
 
-    // Show file selector when the video cannot be loaded.
+    // Show the local file selector if loading fails.
 
     video.addEventListener("error", () => {
+
         prompt.hidden = false;
+
+        console.error(
+            "Video loading failed:",
+            video.currentSrc || video.src,
+            video.error
+        );
+
     });
 
     if (video.error) {
+
         prompt.hidden = false;
+
     }
 
-    // Allow the user to manually select a local video.
+    // Allow manual selection of a local video.
 
     input.addEventListener("change", () => {
 
@@ -1794,7 +1897,9 @@ document.querySelectorAll(".clip").forEach(clip => {
         if (!file) return;
 
         if (localURL) {
+
             URL.revokeObjectURL(localURL);
+
         }
 
         localURL = URL.createObjectURL(file);
@@ -1806,21 +1911,25 @@ document.querySelectorAll(".clip").forEach(clip => {
         video.load();
 
         video.play().catch(() => {
+
             prompt.hidden = false;
+
         });
 
         input.value = "";
 
     });
 
-    // Automatically pause other videos when a new video starts.
+    // Pause all other videos when a new video starts.
 
     video.addEventListener("play", () => {
 
         document.querySelectorAll("video").forEach(otherVideo => {
 
             if (otherVideo !== video) {
+
                 otherVideo.pause();
+
             }
 
         });
@@ -1832,4 +1941,5 @@ document.querySelectorAll(".clip").forEach(clip => {
 </script>
 
 </body>
+
 </html>
